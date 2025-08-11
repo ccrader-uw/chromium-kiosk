@@ -1,0 +1,6 @@
+[Unit]
+Description=Restart computer
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/systemctl --force reboot

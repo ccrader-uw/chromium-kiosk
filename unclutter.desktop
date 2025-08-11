@@ -1,0 +1,5 @@
+[Desktop Entry]
+Type=Application
+Exec=sh -c "sleep 1; unclutter -idle 1 -root"
+Hidden=False
+Name=Unclutter Mouse Hiding
